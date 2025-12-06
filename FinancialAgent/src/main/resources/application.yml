@@ -1,0 +1,21 @@
+spring:
+  ai:
+    google:
+      api-key: AIzaSyAvO6h6hzajifLwu2O-ARUAfIitc_y3Jd8
+      chat:
+        options:
+          model: gemini-1.5-flash
+    ollama:
+      base-url: http://localhost:11434
+      embedding:
+        model: nomic-embed-text
+    vectorstore:
+      pgvector:
+        index-type: HNSW
+        dimension: 768
+        initialize-schema: true
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/market
+    username: postgres
+    password: admin
